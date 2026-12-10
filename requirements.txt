@@ -1,0 +1,7 @@
+mlagents==0.30.0
+mlagents-envs==0.30.0
+numpy==1.21.2
+protobuf==3.19.6
+cattrs==1.5.0
+tensorboard==2.11.2
+grpcio==1.48.2

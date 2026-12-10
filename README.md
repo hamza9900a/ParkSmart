@@ -2,7 +2,7 @@
 
 A 3D car parking simulator built in Unity, where a reinforcement learning agent (Unity ML-Agents, PPO) learns to park a car. The project compares how the PPO entropy coefficient (beta) affects training.
 
-![Gameplay](docs/screenshots/gameplay.png)
+![Gameplay](docs/screenshots/gameplay.PNG)
 
 ## Features
 - 3D parking environment with a controllable car
@@ -51,8 +51,8 @@ Beta controls how strongly PPO rewards exploration. Three configs were compared.
 | `experiment_medium_beta.yaml` | 0.005 | -0.98 | -0.365 |
 | `experiment_high_beta.yaml` | 0.010 | -1.62 | -0.761 |
 
-![Cumulative reward](docs/results/cumulative_reward.png)
-![Entropy](docs/results/entropy.png)
+![Cumulative reward](docs/results/cumulative_reward.PNG)
+![Entropy](docs/results/entropy.PNG)
 
 ### Findings
 - Lower beta ended with the highest reward, and higher beta ended with the lowest.

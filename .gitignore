@@ -136,8 +136,8 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
-config/results/
-results/
+/results/
+/config/results/
 .venv/
 venv/
 __pycache__/
